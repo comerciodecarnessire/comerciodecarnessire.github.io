@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.seudominio.com.br/sitemap.xml
+Sitemap: https://comerciodecarnessire.github.io/sitemap.xml
