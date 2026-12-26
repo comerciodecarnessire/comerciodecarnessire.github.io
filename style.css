@@ -2,3 +2,71 @@
 @media(max-width:800px){.nav-links{gap:18px}.nav-links>a:not(.nav-cta){display:none}.hero-grid{grid-template-columns:1fr .7fr;gap:25px}.mark-frame{width:260px}.intro-grid,.contact-grid{gap:45px}.location-grid{gap:35px}}
 @media(max-width:620px){.container{width:min(100% - 36px,480px)}.site-header{height:72px}.brand img{width:46px;height:46px}.brand{font-size:8px}.brand b{font-size:17px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#171714;padding:20px 22px 24px;align-items:stretch;gap:16px;box-shadow:0 15px 20px #0004}.nav-links.open{display:flex;flex-direction:column}.nav-links>a:not(.nav-cta){display:block;padding:7px 0}.nav-cta{text-align:center}.hero{min-height:0}.hero-grid{grid-template-columns:1fr;padding:75px 0 95px;gap:48px}.hero h1{font-size:54px}.hero-lead{font-size:14px}.hero-mark{justify-self:center}.mark-frame{width:230px}.hero-bottom{font-size:8px}.section{padding:72px 0}.intro-grid,.contact-grid,.location-grid{grid-template-columns:1fr;gap:30px}.intro h2,.location h2{font-size:46px}.intro-text{padding-top:0}.contact-band{padding:70px 0}.contact-card{justify-self:stretch;max-width:none}.contact-card strong{font-size:23px}.map-card{height:300px}.final-inner{display:grid;grid-template-columns:72px 1fr;gap:15px}.final-inner>img{width:72px;height:72px}.final-cta h2{font-size:28px}.final-inner .button{grid-column:1/-1;margin:8px 0 0}.footer-inner{flex-direction:column;gap:9px}.floating-whatsapp{width:50px;height:50px;right:15px;bottom:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+.hours {
+  background: #e9e3d5;
+}
+
+.hours-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.hours-container h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(40px, 5vw, 58px);
+  line-height: 1.1;
+}
+
+.hours-container h2 em {
+  color: #a62b30;
+}
+
+.hours-description {
+  color: #69665e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.hours-card {
+  background: #fffdf8;
+  padding: 30px;
+  border: 1px solid #ded6c5;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e9e3d5;
+  font-size: 13px;
+}
+
+.hours-row strong {
+  color: #a62b30;
+  white-space: nowrap;
+}
+
+.hours-note {
+  color: #777166;
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 22px 0 0;
+}
+
+@media (max-width: 620px) {
+  .hours-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hours-card {
+    padding: 20px;
+  }
+
+  .hours-row {
+    font-size: 12px;
+  }
+}
